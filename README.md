@@ -12,8 +12,12 @@ Permite crear, listar y eliminar productos.
 ## Instalación rápida
 
 1. Clonar proyecto.
+ ```bash
+git clone git@github.com:Jeean1/backend-prueba-igloolab.git
+cd back
+```
 
-2. Instalar dependencias:
+3. Instalar dependencias:
 
 ```bash
 npm install
